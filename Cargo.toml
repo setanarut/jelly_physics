@@ -1,0 +1,16 @@
+[package]
+name = "jelly_physics"
+version = "0.2.1"
+edition = "2024"
+description = "2D soft body physics engine based on point masses"
+categories = ["game-development", "algorithms", "science"]
+repository = "https://github.com/setanarut/jelly_physics"
+changelog = "CHANGELOG.md"
+license = "MIT"
+
+[dependencies]
+glam = "0.27.0"
+slotmap = "1.1.1"
+
+[dev-dependencies]
+macroquad = "0.4.16"
